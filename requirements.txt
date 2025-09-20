@@ -1,0 +1,34 @@
+# Web Scraping Dependencies
+selenium>=4.15.0
+seleniumbase>=4.20.0
+webdriver-manager>=4.0.0
+undetected-chromedriver>=3.5.0
+speechrecognition>=3.10.0
+pydub>=0.25.1
+
+# Data Processing
+pandas>=2.0.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# HTTP Requests (alternative to Selenium for simple requests)
+requests>=2.31.0
+urllib3>=2.0.0
+
+# Data Export
+openpyxl>=3.1.0  # For Excel export if needed
+
+# Utilities
+python-dotenv>=1.0.0  # For environment variables
+tqdm>=4.65.0  # Progress bars
+
+# AI/LLM Integration
+google-generativeai>=0.3.0  # Google Gemini API
+
+# Optional: For advanced scraping
+scrapy>=2.11.0  # Full-featured scraping framework
+playwright>=1.40.0  # Alternative to Selenium
+
+# Development and Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
